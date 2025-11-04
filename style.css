@@ -1,0 +1,241 @@
+:root {
+  --primary: #a3c4f3; /* biru pastel lembut */
+  --secondary: #f4f6fa; /* abu muda lembut */
+  --text: #333;
+  --accent: #6a89cc; /* biru elegan */
+  --white: #ffffff;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--secondary);
+  color: var(--text);
+  margin: 0;
+  line-height: 1.7;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  padding: 0.8rem 2rem;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Nama kiri */
+.nav-brand {
+  color: var(--white);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Menu navbar */
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end; /* dorong ke kanan */
+  align-items: center;
+  gap: 1.0rem; /* jarak antar menu */
+  flex: 1;
+}
+
+/* Tautan menu */
+.navbar a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.navbar a:hover {
+  color: #eaf2ff;
+  transform: scale(1.08);
+}
+
+.navbar i {
+  width: 18px;
+  height: 18px;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: var(--white);
+  padding: 3rem 1rem 4rem;
+  text-align: center;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 4rem;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.profile-pic {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.profile-img {
+  width: 200%;
+  height: 200%;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+.info h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+
+.info p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.info i {
+  width: 18px;
+  height: 18px;
+}
+
+/* Section */
+.section {
+  background: var(--white);
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 85%;
+  max-width: 900px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  scroll-margin-top: 100px;
+}
+
+.section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.section h2 {
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Pengalaman Organisasi */
+.organization ul li {
+  margin-bottom: 0.6rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.organization ul li::before {
+  content: "•";
+  color: var(--accent);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* List dan isi */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+ul li::before {
+  content: "•";
+  color: var(--accent);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 0.8rem;
+}
+
+.skills-grid span {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background-color: var(--secondary);
+  padding: 0.9rem 1.1rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.skills-grid span:hover {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: var(--primary);
+  color: var(--white);
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+/* Animasi lembut */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
